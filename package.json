@@ -12,11 +12,11 @@
   ],
   "scripts": {
     "build": "tsc",
-    "test": "jest",
-    "test:unit": "jest __tests__/unit",
-    "test:property": "jest __tests__/property",
-    "test:watch": "jest --watch",
-    "test:coverage": "jest --coverage",
+    "test": "vitest run",
+    "test:unit": "vitest run __tests__/unit",
+    "test:property": "vitest run __tests__/property",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
     "prepare": "husky",
     "lint": "prettier --check .",
     "format": "prettier --write ."
@@ -41,20 +41,18 @@
   },
   "devDependencies": {
     "@types/babel__traverse": "^7.20.5",
-    "@types/jest": "^30.0.0",
     "@types/node": "^26.6.11",
     "husky": "^9.1.7",
-    "jest": "^30.5.2",
     "lint-staged": "^17.6.3",
     "prettier": "^3.10.1",
-    "ts-jest": "^29.4.15",
-    "typescript": "~6.0.3"
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.2"
   },
   "dependencies": {
-    "@babel/parser": "^7.23.6",
-    "@babel/traverse": "^7.23.6",
-    "@babel/types": "^7.23.6",
-    "commander": "^14.0.3",
+    "@babel/parser": "^8.1.5",
+    "@babel/traverse": "^8.1.5",
+    "@babel/types": "^8.1.5",
+    "commander": "^15.1.0",
     "fast-check": "^4.11.0"
   },
   "lint-staged": {
