@@ -13,10 +13,10 @@
   "scripts": {
     "build": "tsc",
     "test": "vitest run",
-    "test:unit": "jest __tests__/unit",
-    "test:property": "jest __tests__/property",
-    "test:watch": "jest --watch",
-    "test:coverage": "jest --coverage",
+    "test:unit": "vitest run __tests__/unit",
+    "test:property": "vitest run __tests__/property",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
     "prepare": "husky",
     "lint": "prettier --check .",
     "format": "prettier --write ."
