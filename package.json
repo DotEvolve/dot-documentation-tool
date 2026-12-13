@@ -1,6 +1,6 @@
 {
   "name": "@dotevolve/documentation-tool",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Automated JSDoc documentation generator for DotEvolve projects",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
