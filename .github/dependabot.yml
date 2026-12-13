@@ -13,16 +13,28 @@ updates:
       - github-packages
     schedule:
       interval: weekly
+      day: monday
+      time: '03:00'
+      timezone: 'UTC'
     target-branch: dev
     open-pull-requests-limit: 3
     groups:
       dotevolve-packages:
         patterns:
           - '@dotevolve/*'
+      npm-updates:
+        patterns:
+          - '*'
+        update-types:
+          - 'minor'
+          - 'patch'
 
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: weekly
+      day: monday
+      time: '03:00'
+      timezone: 'UTC'
     target-branch: dev
     open-pull-requests-limit: 3
