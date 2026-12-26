@@ -1,6 +1,6 @@
 # Agent Development & Operations Guide
 
-## 1. Architectural Precedence
+## 1. Architectural Precedence & Steering Files
 
 Local `.kiro/` steering files (if present) or the instructions in this document serve as authoritative reference.
 
