@@ -3,7 +3,7 @@ import path from 'path';
 
 // Feature: codebase-quality-improvements, Property 6: fast-check Version Consistency
 describe('Property 6: fast-check Version Consistency', () => {
-  it('all workspace package.json files declaring fast-check must use major version 4', () => {
+  it('all workspace package.json files declaring fast-check must use major version 5', () => {
     // Assuming workspace root is the parent directory of dot-documentation-tool
     const workspaceRoot = path.resolve(__dirname, '../../../');
 
@@ -25,14 +25,14 @@ describe('Property 6: fast-check Version Consistency', () => {
           (pkg.devDependencies && pkg.devDependencies['fast-check']);
 
         if (fastCheckVer) {
-          // The semver range should start with ^4, ~4, or 4
+          // The semver range should start with ^5, ~5, or 5
           const isValid =
-            fastCheckVer.trim().startsWith('^4') ||
-            fastCheckVer.trim().startsWith('~4') ||
-            fastCheckVer.trim().startsWith('4');
+            fastCheckVer.trim().startsWith('^5') ||
+            fastCheckVer.trim().startsWith('~5') ||
+            fastCheckVer.trim().startsWith('5');
           if (!isValid) {
             throw new Error(
-              `Repo ${repoDir} uses fast-check version ${fastCheckVer}, expected major version 4.`
+              `Repo ${repoDir} uses fast-check version ${fastCheckVer}, expected major version 5.`
             );
           }
           expect(isValid).toBe(true);
